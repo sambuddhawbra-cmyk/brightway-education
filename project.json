@@ -1,0 +1,22 @@
+{
+  "overview": "A clean, professional website for Brightway Computer Education — a small computer training institution. Features a hero section, course highlights, about section, key features, contact form, and footer with responsive design.",
+  "features": [
+    "Hero section with institution name and tagline",
+    "Course overview with cards for featured programs",
+    "About section with mission and stats",
+    "Why Choose Us feature highlights",
+    "Contact form with validation",
+    "Responsive navigation with mobile menu",
+    "Footer with links and contact details"
+  ],
+  "category": "education",
+  "tags": [
+    "education",
+    "institution",
+    "computer",
+    "courses",
+    "showcase",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-24T16:01:33.579Z"
+}
